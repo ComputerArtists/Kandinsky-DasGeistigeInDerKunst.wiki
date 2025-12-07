@@ -7,7 +7,8 @@ Hier die komplette Sammlung der Skripte, die wir zusammen gebaut haben – sorti
 ## [Kandinsky-Generator](KandinskyGenerator)
 Farbenpraller, abstrakter Expressionismus à la Wassily Kandinsky (Bauhaus-Zeit). Bunte Formen, freie Linien, transparente Farbflächen.
 → Mausklick = neues Bild, „s“ = speichern
-Kubismus-Transformer (flächig & clean)
+
+## [Kubismus-Transformer](KubismusTransformer) (flächig & clean)
 Nimmt jedes Foto und zerlegt es in harte, flächige Voronoi-Facetten – 100 % kubistisch, komplett ohne Linien (letzte Version).
 → Bild ins Sketch-Verzeichnis legen → fertig
 Polynom-Dreiecke

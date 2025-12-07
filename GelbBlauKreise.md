@@ -20,6 +20,3 @@ Mausklick irgendwo ins Fenster → neues Bild wird generiert
 Taste s → speichert das aktuelle Bild als gelb-blau-kreise-####.png im Sketch-Ordner
 Taste b → wechselt den Blend-Modus zu ADD (leuchtend, sonnig)
 Taste m → wechselt zurück zu MULTIPLY (weich, tief, malerisch)
-
-Anpassungsmöglichkeiten (einfach ändern)
-Java

@@ -11,7 +11,8 @@ Farbenpraller, abstrakter Expressionismus à la Wassily Kandinsky (Bauhaus-Zeit)
 ## [Kubismus-Transformer](KubismusTransformer) (flächig & clean)
 Nimmt jedes Foto und zerlegt es in harte, flächige Voronoi-Facetten – 100 % kubistisch, komplett ohne Linien (letzte Version).
 → Bild ins Sketch-Verzeichnis legen → fertig
-Polynom-Dreiecke
+
+## [Polynom-Dreiecke](Polynom-Dreiecke)
 Erzeugt wunderschöne, symmetrische Dreiecks-Mandalas basierend auf beliebigen Polarkoordinaten-Formeln (r³, r⁵, r·sin(7θ) usw.).
 → einfach das Polynom oben ändern
 Impressionismus-Transformer

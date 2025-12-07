@@ -21,3 +21,34 @@ Perfekt für Porträts, Landschaften oder einfach nur, um zu sehen, wie dein Sel
 Licht wird Farbe, Farbe wird Gefühl – in Sekunden.
 Viel Spaß beim Malen mit Code!
 
+Impressionismus:
+
+[KunstGeschichten - Museum Barberini](https://www.museum-barberini.de/files/Impressionismus_KunstGeschichten_2021.pdf)
+
+[Impressionismus.pdf - Oliver Lanz](http://www.oliverlanz.com/wordpress/wp-content/uploads/2018/10/Impressionismus.pdf)
+
+[Impressionismus – Die „neue Malerei“ und die zentrale Rolle der ...](https://bildungsportal.sachsen.de/opal/auth/RepositoryEntry/46158118926/CourseNode/1726021840777376006/02_Impressionismus.pdf)
+
+Monet, Renoir oder Seurat:
+
+[RENOIR, MONET, GAUGUIN Images of a Floating World The ...](https://www.museum-folkwang.de/sites/default/files/document/MFolkwang_Press%20materials_Renoir%20Monet%20Gauguin_0.pdf)
+
+[Seurat, paintings and drawings - MoMA](https://assets.moma.org/documents/moma_catalogue_2792_300190140.pdf)
+
+[Auguste Renoir](https://digital.ub.uni-paderborn.de/download/pdf/2628819.pdf)
+
+Technik des Impressionismus:
+
+[Mit offenem Blick. Der Maler Pissarro - Museum Barberini](https://www.museum-barberini.de/files/Pissarro_Einfache_Sprache.pdf)
+
+[Pierre-Auguste Renoir - Kurzbericht zu Maltechnik und Zustand](https://forschungsprojekt-impressionismus.de/bilder/pdf/38.pdf)
+
+[Licht an! Impressionistische Malerei im Wallraf ...](http://museenkoeln.de/downloads/museumsdienst/MK1609_005_LehrmaterialMuseumsbus_Wallraf.pdf)
+
+Pointillismus:
+
+[Pointillismus - Alois Grichting](https://www.aloisgrichting.ch/data/Module/archive/17-kunst-1/00000018.pdf)
+
+[FROM DOTS TO SQUARES – SHIFT](https://studienart.gko.uni-leipzig.de/kikunst/2024/04/11/from-dots-to-squares/)
+
+[Master of pointillism - Kröller-Müller Museum](https://krollermuller.nl/media/tentoonstellingen/online_booklet_seurat_en.pdf)

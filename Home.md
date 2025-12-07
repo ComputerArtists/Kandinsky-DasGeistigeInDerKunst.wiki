@@ -19,7 +19,8 @@ Erzeugt wunderschöne, symmetrische Dreiecks-Mandalas basierend auf beliebigen P
 ## [Impressionismus-Transformer](ImpressionismusTransformer)
 Verwandelt jedes Bild in einen impressionistischen/pointillistischen Pinselstrich-Look (Monet-/Seurat-Stil). Tausende kleiner, halbtransparenter Striche.
 → Bild reinlegen, „s“ = speichern
-[Musik  Bild (Melodie + Kontrapunkt)](MusikBild(MelodieKontrapunkt))
+
+## [Musik  Bild (Melodie + Kontrapunkt)](MusikBild(MelodieKontrapunkt))
 Echtzeit-Synästhesie: jede Musikdatei (MP3/WAV) wird live in ein pulsierendes, zweistimmiges Kunstwerk verwandelt (Melodie oben, Kontrapunkt unten).
 → braucht die Processing Sound-Bibliothek
 

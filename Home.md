@@ -15,7 +15,8 @@ Nimmt jedes Foto und zerlegt es in harte, flächige Voronoi-Facetten – 100 % k
 ## [Polynom-Dreiecke](Polynom-Dreiecke)
 Erzeugt wunderschöne, symmetrische Dreiecks-Mandalas basierend auf beliebigen Polarkoordinaten-Formeln (r³, r⁵, r·sin(7θ) usw.).
 → einfach das Polynom oben ändern
-Impressionismus-Transformer
+
+## [Impressionismus-Transformer](ImpressionismusTransformer)
 Verwandelt jedes Bild in einen impressionistischen/pointillistischen Pinselstrich-Look (Monet-/Seurat-Stil). Tausende kleiner, halbtransparenter Striche.
 → Bild reinlegen, „s“ = speichern
 Musik → Bild (Melodie + Kontrapunkt)

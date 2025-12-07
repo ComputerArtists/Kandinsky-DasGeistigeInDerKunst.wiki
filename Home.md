@@ -4,7 +4,7 @@
 (alle für Processing 4/5, sofort lauffähig)
 Hier die komplette Sammlung der Skripte, die wir zusammen gebaut haben – sortiert nach Thema:
 
-[Kandinsky-Generator](KandinskyGenerator)
+## [Kandinsky-Generator](KandinskyGenerator)
 Farbenpraller, abstrakter Expressionismus à la Wassily Kandinsky (Bauhaus-Zeit). Bunte Formen, freie Linien, transparente Farbflächen.
 → Mausklick = neues Bild, „s“ = speichern
 Kubismus-Transformer (flächig & clean)

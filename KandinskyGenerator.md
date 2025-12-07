@@ -4,17 +4,17 @@ Dieses Processing-Skript erzeugt in Sekundenbruchteilen ein neues, farbenprächt
 ## Was du siehst,
  ist jedes Mal 100 % einzigartig und entsteht komplett automatisch:
 
-große, halbtransparente Farbflächen als atmosphärischer Hintergrund
+* große, halbtransparente Farbflächen als atmosphärischer Hintergrund
 
-kräftige geometrische Formen (Kreise, Dreiecke, Rechtecke) in Primärfarben + Schwarz/Weiß
+* kräftige geometrische Formen (Kreise, Dreiecke, Rechtecke) in Primärfarben + Schwarz/Weiß
 
-konzentrische Kreise und Überlagerungen
+* konzentrische Kreise und Überlagerungen
 
-schwungvolle, freie Linien und Kritzeleien
+* schwungvolle, freie Linien und Kritzeleien
 
-kleine bunte Akzente und Punkte
+* kleine bunte Akzente und Punkte
 
-leichte Papier-Textur als Finish
+* leichte Papier-Textur als Finish
 
 Farben, Positionen, Größen und Drehungen sind zufällig, aber so abgestimmt, dass immer eine typische Kandinsky-Energie entsteht: Rhythmus, Bewegung, emotionale Spannung – genau das, was Kandinsky „innere Notwendigkeit“ nannte.
 
